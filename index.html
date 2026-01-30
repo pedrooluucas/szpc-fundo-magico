@@ -7,13 +7,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/css/reset.css">
+    <link rel="stylesheet" href="/src/css/style.css">
+    <link rel="stylesheet" href="/src/css/responsive.css">
 </head>
 <body>
     <header>
         <h1>Fundo Mágico</h1>
         <p class="subtitle">Transforme suas ideias em backgrounds incríveis com o poder da IA. Descreva oque você imagina e veja a magia acontecer.</p>
     </header>
-    <main>
+    <main class="container">
         <section class="card main-card">
             <h2 class="card-header">
                 Descreva o background que você deseja
@@ -21,6 +24,9 @@
             <form class="form-group">
                 <textarea rows="5" id="description" placeholder="Ex: Um gradiente azul suave que vai de azul claro para azul escuro"></textarea>
             </form>
+            <button id="generate-btn" class="btn-magic">
+                <span id="btn-text">Gerar Background Mágico</span>
+            </button>
         </section>
 
         <section id="preview-section" class="preview-card"></section>
